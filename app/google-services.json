@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249912738506",
+    "project_id": "lab4-d9390",
+    "storage_bucket": "lab4-d9390.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249912738506:android:14ebcc8781490d23b8aa33",
+        "android_client_info": {
+          "package_name": "com.example.lab4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1hHofhZxb3IW57-UhpliVtDdeiGmD-zs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
